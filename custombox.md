@@ -1,5 +1,5 @@
 Welcome to the vagrant-libvirt wiki!
-Custombox 
+Custombox ( el6 )
 
 <!--
 Thank you for reporting issues to vagrant-libvirt. 
